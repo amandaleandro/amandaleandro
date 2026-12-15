@@ -14,7 +14,7 @@ permissions:
   contents: read
 jobs:
   secret-scan:
-    uses: amandaleandro/amandaleandro/.github/workflows/a2y-security-reusable.yml@b166a817bfc166062d43b8b419a676ea3556d661
+    uses: amandaleandro/amandaleandro/.github/workflows/a2y-security-reusable.yml@479be2f544d1b396d464aa726d88c2cfd4a84aea
 ```
 
 Do not inherit secrets. The caller repository is checked out with read-only permissions. Adjust branch filters to each default branch. Do not replace existing local baseline workflows until the reusable pilot and hosted Actions are validated. A failed check is not a merge block unless rulesets or branch protection require it.
