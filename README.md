@@ -1,26 +1,31 @@
+# Amanda Leandro
 
-# Perfil de DevOps/SRE e Desenvolvedora Fullstack
+**Site Reliability Engineer (SRE) | DevOps | Cloud & Platform Engineering**
 
-Olá! 👋 Bem-vindo ao meu perfil do GitHub. Sou apaixonada por DevOps, SRE e desenvolvimento fullstack, e este é o lugar onde compartilho meus projetos, aprendizados e ideias.
+Atuo na interseção entre engenharia de software, infraestrutura em nuvem e confiabilidade de sistemas. Meu foco é automatizar operações, tornar entregas mais seguras e melhorar a disponibilidade e a observabilidade das aplicações.
 
-## Sobre Mim
+## Engenharia na prática
 
-Meu nome é Amanda Leandro Soares Do Carmo, e sou um(a) profissional de tecnologia com experiência em diversas áreas, incluindo:
+- **Cloud & IaC:** AWS, Azure, Terraform e automação de infraestrutura.
+- **Containers & GitOps:** Docker, Kubernetes, EKS, AKS e Argo CD.
+- **CI/CD & segurança:** GitHub Actions, GitLab CI/CD e práticas de DevSecOps.
+- **SRE & observabilidade:** Datadog, Prometheus, Grafana, OpenTelemetry, SLI/SLO, error budgets e resposta a incidentes.
+- **Software & dados:** JavaScript/TypeScript, Python, Node.js, Next.js, PostgreSQL, MySQL e Redis.
 
-- Implementação e automação de infraestrutura em nuvem.
-- Arquitetura e desenvolvimento de aplicações fullstack.
-- Práticas de DevOps e SRE para garantir alta disponibilidade e escalabilidade.
-- Cultura de CI/CD e DevSecOps.
+## Projetos públicos em destaque
 
-## Tecnologias que Trabalho
+| Projeto | O que demonstra |
+| --- | --- |
+| [AWS EC2 + Terraform](https://github.com/amandaleandro/Ec2) | Infraestrutura como código, redes na AWS e automação de CI/CD. |
+| [AWS ECS + Terraform](https://github.com/amandaleandro/ECS) | Provisionamento de infraestrutura para aplicações em contêineres. |
 
-- **Linguagens de Programação:** JavaScript/Node.js, Python, Go, etc.
-- **Infraestrutura e Cloud:** AWS, Azure, GCP, Docker, Kubernetes, Terraform, Ansible, etc.
-- **Bancos de Dados:** MySQL, PostgreSQL, MongoDB, Redis, etc.
-- **Ferramentas de CI/CD:** Jenkins, GitLab CI/CD, Travis CI, GitHub Actions, etc.
+Também desenvolvo soluções de software de ponta a ponta, conectando necessidades de negócio, arquitetura, automação e operação. Os códigos de projetos comerciais privados permanecem protegidos.
 
+## English
 
-- **LinkedIn:** [Amanda Leandro Soares do Carmo](https://www.linkedin.com/in/amandalscarmo/)
-- **Email:** amandaleandrosoares@gmail.com
+I'm a Site Reliability / DevOps Engineer with experience in cloud infrastructure, infrastructure as code, Kubernetes, delivery automation and observability. I enjoy solving reliability challenges and building maintainable software systems.
 
-Fique à vontade para explorar meus projetos e entrar em contato se tiver alguma dúvida, sugestão ou oportunidade de colaboração. Vamos construir coisas incríveis juntos! 😊
+## Contato
+
+[LinkedIn — Amanda Leandro](https://www.linkedin.com/in/amandalscarmo/)
+
