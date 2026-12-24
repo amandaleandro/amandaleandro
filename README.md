@@ -16,6 +16,7 @@ Atuo na interseção entre engenharia de software, infraestrutura em nuvem e con
 
 | Projeto | O que demonstra |
 | --- | --- |
+| [SRE & DevOps Labs](https://github.com/amandaleandro/sre-devops-labs) | SLO e alertas por burn rate, canário com rollback automático, experimento de caos com post-mortem e deploy no GCP sem chaves. |
 | [AWS EC2 + Terraform](https://github.com/amandaleandro/Ec2) | Infraestrutura como código, redes na AWS e automação de CI/CD. |
 | [AWS ECS + Terraform](https://github.com/amandaleandro/ECS) | Provisionamento de infraestrutura para aplicações em contêineres. |
 
